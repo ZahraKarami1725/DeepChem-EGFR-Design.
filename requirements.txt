@@ -1,0 +1,9 @@
+# Python Dependencies for EGFR Inhibitor Design with DeepChem
+
+pandas
+numpy
+deepchem
+scikit-learn
+rdkit
+chembl_webresource_client
+tensorflow # DeepChem uses TensorFlow as a backend for GraphConvModel
